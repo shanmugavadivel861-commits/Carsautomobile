@@ -1,0 +1,37 @@
+﻿
+
+@model Loginview
+
+
+<div class="container">
+	<div class="row">
+		<div class="col-md-12">
+			<h2 class="text-center text-uppercase">Login</h2>
+		</div>
+	</div>
+	<div class="row justify-content-center">
+		<div class="col-md-6 border-1 border p-4">
+			<form method="post">
+				<div class="mb-3">
+					<label asp-for="Username" class="form-label"></label>
+					<input asp-for="Username" class="form-control" />
+					<span asp-validation-for="@Model.Username" class="text-danger"></span>
+				</div>
+				<div class="mb-3">
+					<label asp-for="Password" class="form-label"></label>
+					<input asp-for="Password" class="form-control" type="password" />
+					<span asp-validation-for="@Model.Password" class="text-danger"></span>
+				</div>
+				<div class="mb-3">
+					
+					<a type="submit" class="btn btn-primary" asp-controller="Brand" asp-action="Index" >Login</a>
+
+				</div>
+
+			</form>
+			
+		</div>
+	</div>
+</div>
+
+
